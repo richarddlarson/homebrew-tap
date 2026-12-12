@@ -7,23 +7,23 @@ class Tmdu < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/richarddlarson/tmdu/releases/download/v0.1.3/tmdu-0.1.3-universal-macos.tar.gz"
-      sha256 "12449184dcc1d6216297919c0a5cd8444220c9ee6cf3aec3ca905e91763463ee"
+      url "https://github.com/richarddlarson/tmdu/releases/download/v0.2.0/tmdu-0.2.0-universal-macos.tar.gz"
+      sha256 "e3a4f36672eb19c8050b13b3f044e5a8c8ea0352392fb2ae5b2d7d0bc610cd86"
     end
     on_intel do
-      url "https://github.com/richarddlarson/tmdu/releases/download/v0.1.3/tmdu-0.1.3-universal-macos.tar.gz"
-      sha256 "12449184dcc1d6216297919c0a5cd8444220c9ee6cf3aec3ca905e91763463ee"
+      url "https://github.com/richarddlarson/tmdu/releases/download/v0.2.0/tmdu-0.2.0-universal-macos.tar.gz"
+      sha256 "e3a4f36672eb19c8050b13b3f044e5a8c8ea0352392fb2ae5b2d7d0bc610cd86"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/richarddlarson/tmdu/releases/download/v0.1.3/tmdu-0.1.3-x86_64-linux.tar.gz"
-      sha256 "cd391525852c4fe5b13f6daa57f424452e3983fadd94fd4ab265ffa5545ae5ca"
+      url "https://github.com/richarddlarson/tmdu/releases/download/v0.2.0/tmdu-0.2.0-x86_64-linux.tar.gz"
+      sha256 "700d31d044e246d02b0d133e259c7c1e3efc6d5871f250ef6d31ba4a29a61b1c"
     end
     on_arm do
-      url "https://github.com/richarddlarson/tmdu/releases/download/v0.1.3/tmdu-0.1.3-aarch64-linux.tar.gz"
-      sha256 "e2764bd7c5630b4a7ad9c07d73e174ac4af0f5c8366640ceb70992b72a5e3d58"
+      url "https://github.com/richarddlarson/tmdu/releases/download/v0.2.0/tmdu-0.2.0-aarch64-linux.tar.gz"
+      sha256 "3e0cbe9cec3e3ed14532378409780242494ee5ac21e99ca481480d524eb0b4d4"
     end
   end
 
